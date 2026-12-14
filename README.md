@@ -36,3 +36,17 @@ Portfolio: https://maharshiozaog.github.io/
 | Resume | Link |
 |---|---|
 | CPU RTL Microarchitecture / Design | [Maharshi_Oza_Resume_RTL_CPU.pdf](https://maharshiozaog.github.io/resume/cpu_rtl/Maharshi_Oza_Resume_RTL_CPU.pdf) |
+
+## Resume Clone – US
+
+| Resume | Link |
+|---|---|
+| Design Verification (CPU) | [Maharshi_Oza_Resume_DV.pdf](https://maharshiozaog.github.io/resume_clone_us/Maharshi_Oza_Resume_DV.pdf) |
+| RTL Design + Low Power (CPU) | [Maharshi_Oza_Resume_RTL.pdf](https://maharshiozaog.github.io/resume_clone_us/Maharshi_Oza_Resume_RTL.pdf) |
+
+## Resume Clone – India
+
+| Resume | Link |
+|---|---|
+| Design Verification (CPU) | [Maharshi_Oza_Resume_DV_India.pdf](https://maharshiozaog.github.io/resume_clone_india/Maharshi_Oza_Resume_DV_India.pdf) |
+| RTL Design + Low Power (CPU) | [Maharshi_Oza_Resume_RTL_India.pdf](https://maharshiozaog.github.io/resume_clone_india/Maharshi_Oza_Resume_RTL_India.pdf) |
